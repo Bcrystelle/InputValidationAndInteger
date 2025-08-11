@@ -1,0 +1,25 @@
+void main() {
+ print("Enter Your Age");
+ String? input = stdin.readLineSync();
+ int? age = int.parse(stdin.readLineSync()!);
+
+if (input != null && input.trim().isNotEmpty) {
+    if (int.tryParse(input.trim()) != null) {
+        age = int.parse(input.trim());
+    }
+}
+
+print("the entereed number is ${age}");
+
+
+if(age !=null) {
+    if (age >= 18) {
+  print("Adult ${age}");
+  }else {
+    print("Minor ${age}");
+  }  
+  }
+  else {
+        print("Please provide your valid age");
+    }
+}
